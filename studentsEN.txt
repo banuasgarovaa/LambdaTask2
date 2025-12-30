@@ -1,0 +1,4 @@
+John Smith 5
+Anna Brown 4
+Mike Johnson 5
+Kate Wilson 3
